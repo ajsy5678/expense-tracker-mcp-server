@@ -8,7 +8,7 @@ import sqlite3
 mcp = FastMCP("ExpenseTracker")
 
 # Database and categories paths
-DB_PATH = "/tmp/expenses.db"
+DB_PATH = os.path.join(os.path.dirname(__file__), "expenses.db")
 CATEGORIES_PATH = os.path.join(
     os.path.dirname(os.path.abspath(__file__)),
     "categories.json"
